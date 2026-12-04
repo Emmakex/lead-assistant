@@ -1,5 +1,14 @@
 # Lead Assistant
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Conversational AI assistant for qualifying and capturing business leads in WordPress.
+>
+> **ES:** Asistente conversacional de IA para captar y cualificar oportunidades comerciales en WordPress.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 AI chatbot and lead generation assistant for WordPress.
 
 ## Product principle
